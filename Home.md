@@ -14,11 +14,11 @@ A 24-bit Nuvoton NAU7802 analog-to-digital converter had been purchased before 
 
 ### Design
 
-Using Eagle CAD software, the PCB layout and signal routing was finalized. All pad dimensions were verified with hand soldering in mind, and a silkscreen was created to guard against errors in manual assembly. Gerber files were generated from the software package and sent to a vendor for manufacture. A text file, also generated from Eagle, containing the PCB parts list is included in the MCU.txt file in the code section. The Gerber files used for fabrication are included in a zip folder in the code section as well.
+Using Eagle CAD software, the PCB layout and signal routing was finalized. All pad dimensions were verified with hand soldering in mind, and a silkscreen was created to guard against errors in manual assembly. Gerber files were generated from the software package and sent to a vendor for manufacture. A text file, also generated from Eagle, containing the PCB parts list is included in the MCU.txt file in the code section. Additionally, the Gerber files used for fabrication are included in a zip folder in the code section along with an image of the incomplete board in the images folder.
 
 ### Assembly
 
-All components were attached to the PCB by hand, using a soldering iron to connect pins to their corresponding pad. No reflow soldering was needed, as the pads were designed and components selected to facilitate straightforward fabrication. The small size of status LEDs and the precision required for the ST chip presented a challenge, but most other components were straightforward by design.
+All components were attached to the PCB by hand, using a soldering iron to connect pins to their corresponding pad. No reflow soldering was needed, as the pads were designed and components selected to facilitate straightforward fabrication. The small size of status LEDs and the precision required for the ST chip presented a challenge, but most other components were straightforward by design. See photos in the images folder for documentation of the assembly process.
 
 ### Programming
 
