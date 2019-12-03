@@ -14,7 +14,7 @@ A 24-bit Nuvoton NAU7802 analog-to-digital converter had been purchased before 
 
 ### Design
 
-Using Eagle CAD software, the PCB layout and signal routing was finalized. All pad dimensions were verified with hand soldering in mind, and a silkscreen was created to guard against errors in manual assembly. Gerber files were generated from the software package and sent to a vendor for manufacture. A text file, also generated from Eagle, containing the PCB parts list is included below, as are the Gerber files used for fabrication.
+Using Eagle CAD software, the PCB layout and signal routing was finalized. All pad dimensions were verified with hand soldering in mind, and a silkscreen was created to guard against errors in manual assembly. Gerber files were generated from the software package and sent to a vendor for manufacture. A text file, also generated from Eagle, containing the PCB parts list is included in the MCU.txt file in the code section. The Gerber files used for fabrication are included in a zip folder in the code section as well.
 
 ### Assembly
 
