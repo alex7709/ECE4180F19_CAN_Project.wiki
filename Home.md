@@ -1,6 +1,6 @@
 # Project Idea
 
-The project concerned the development of a PCB to take analog outputs from a strain gauge, translate them into I2C signals, and transform those signals into CAN signals which will be passed into a Georgia Tech Motorsports (GTMS) vehicle’s CAN bus. This PCB will enable the GTMS team to measure forces applied to vehicle aerodynamic elements and frame members through precise strain measurement and was initiated by Jack Glennon and Dylan Nektalov, who are both GTMS members.
+The project concerned the development of a PCB to take analog outputs from a strain gauge, translate them into I2C signals, and transform those signals into CAN signals which will be passed into a Georgia Tech Motorsports (GTMS) vehicle’s CAN bus. This PCB will enable the GTMS team to measure forces applied to vehicle aerodynamic elements and frame members through precise strain measurement and was initiated by Jack Glennon and Dylan Nektalov, who are both GTMS members. Alex Swartz provided additional support.
 
 PCB construction, where possible, was to incorporate materials already in GTMS's possession to reduce expenditures and facilitate simple repair in the case of device failure. Physical simplicity, durability, signal accessibility, and compact design were primary considerations due to the device's critical status and its location in compact formula-style vehicle.
 
@@ -22,11 +22,13 @@ All components were attached to the PCB by hand, using a soldering iron to conne
 
 ### Programming
 
-Using an online tool provided by the microcontroller manufacturer, desired pin functionality was first selected.
+Using an online tool provided by the microcontroller manufacturer, desired pin functionality was first selected. Code for the ST microcontroller is provided under the code tab above. 
 
 ### Testing
 
 To read the CAN messages placed on the bus and display them on a PC for easy proof of functionality, C code was developed using the online MBED compiler and then downloaded to the chip. First, open-source test code from the MBED wiki page was read in, and two CAN breakout boards were connected to the MBED's CAN pins for a loop-back test. Initially, the loop-back test failed, as it was incorrectly assumed that the 120 kOhm termination resistors were on the SK Pang board. However, two through-hole resistors connected to the breakout board's terminal blocks with jumper wires solved this issue. Once the the test finally proved successful, the second CAN board was disconnected, and the first hooked up to the CAN output from the project's PCB. Custom code enabling message filtering was applied, and the system was activated. As anticipated, the appropriate messages from the sensors showed on the PC serial terminal application, confirming correct device operation.
+
+[This video](https://www.youtube.com/) contains a demonstration, and the MBED code used to display messages is included in the code section. 
 
 ### Future Work
 
