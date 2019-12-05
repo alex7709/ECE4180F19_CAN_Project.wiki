@@ -26,6 +26,8 @@ Using an online tool provided by the microcontroller manufacturer, desired pin f
 
 ### Testing
 
+After the microcontroller was attached to the PCB and the on-board power supply was assembled, a preliminary test was done to make sure the status LEDs powered on. Once the board had been completed, the Keil compiler was used to verify the controller could read and display values from a potentiometer mimicking the analog strain gauge's output. Validation then moved to the MBED.   
+
 To read the CAN messages placed on the bus and display them on a PC for easy proof of functionality, C code was developed using the online MBED compiler and then downloaded to the chip. First, open-source test code from the MBED wiki page was read in, and two CAN breakout boards were connected to the MBED's CAN pins for a loop-back test. Initially, the loop-back test failed, as it was incorrectly assumed that the 120 Ohm termination resistors were on the SK Pang board. However, two through-hole resistors connected to the breakout board's terminal blocks with jumper wires solved this issue. Once the the test finally proved successful, the second CAN board was disconnected, and the first hooked up to the CAN output from the project's PCB. Custom code enabling message filtering was applied, and the system was activated. As anticipated, the appropriate messages from the sensors showed on the PC serial terminal application, confirming correct device operation.
 
 [This video](https://www.youtube.com/) contains a demonstration, and the MBED code used to for both loop-back testing and displaying messages is included in the code section. 
