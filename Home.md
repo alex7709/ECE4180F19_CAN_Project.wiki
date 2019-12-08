@@ -22,7 +22,7 @@ All components were attached to the PCB by hand, using a soldering iron to conne
 
 ### Programming
 
-Using STM32 CubeMX, an online tool provided by the microcontroller manufacturer, desired microcontroller pin functionality was first selected. Using the Keil compiler, variables, function prototypes, peripherals, type definitions, and other supporting C code were then created while a custom program to initialize I2C and CAN on the chip was developed, largely from referencing included STM header files. This combined code, when written to the device, enabled I2C, ADC, CAN, GPIO, and system clock functionality with an emphasis on interrupt-driven operation. Code running on the ST microcontroller is provided under the code tab above, with main code in the main folder and supporting programs in surrounding locations. 
+Using STM32 CubeMX, an online tool provided by the microcontroller manufacturer, desired microcontroller pin functionality was first selected. Using the Keil compiler, variables, function prototypes, peripherals, type definitions, and other supporting C code were then created while a custom program to initialize I2C and CAN on the chip was developed, largely from referencing included STM header files. This combined code, when written to the device, enabled I2C, ADC, CAN, GPIO, and system clock functionality with an emphasis on interrupt-driven operation. Code running on the ST microcontroller is provided under the code tab above, with main code in the code folder and supporting programs in surrounding locations. 
 
 ### Testing
 
