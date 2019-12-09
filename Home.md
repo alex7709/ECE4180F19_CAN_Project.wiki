@@ -34,7 +34,7 @@ To read the CAN messages placed on the bus and display them on a PC for easy pro
 
 ### Future Work
 
-A modification will be made to future versions of the board, as a sleep pin on the CAN transceiver was not connected to the microcontroller to be pulled low, and prevented correct device operation until a jumper wire was soldered and grounded as a temporary fix.  
+A modification will be made to future versions of the board, as a sleep pin on the CAN transceiver was not connected to the microcontroller to be pulled low, and prevented correct device operation until a jumper wire was soldered and grounded as a temporary fix. Additional silkscreen patterns for the Analog In header and a DIP switch for the Boot0 pin will also be added.  
 
 After modification, the board will be incorporated into the current GTMS competition vehicle and feed strain measurements onto its CAN bus, as this portion functions as intended. These signals can then be read by diagnostic tools to assist team members in improving vehicle design and logging stress events. It is anticipated this design will provide years of reliable service and can be transferred to new vehicle iterations with minimal modification.
 
